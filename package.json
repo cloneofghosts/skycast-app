@@ -12,7 +12,7 @@
     "deploy": "gh-pages -d build"
   },
   "dependencies": {
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "web-vitals": "^6.2.3"
@@ -24,7 +24,7 @@
     "gh-pages": "^6.3.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.1.11",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "browserslist": {
     "production": [
